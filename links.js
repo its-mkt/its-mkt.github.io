@@ -31,9 +31,9 @@
 window.PORTAL_LINKS = [
   {
     id: 'dash',
-    group: '대시보드',
+    group: '사내 서비스',
     icon: 'chart',
-    note: '광고 · 사이트 성과 분석',
+    note: '직접 만들어 쓰는 업무 서비스',
     items: [
       {
         id: 'ads',
@@ -42,6 +42,7 @@ window.PORTAL_LINKS = [
         url: '/ad-insight/',
         desc: '매체 광고비 · 견적 · 구매 통계',
         tags: 'ad-insight 광고 견적 네이버 구글 CPA 종합 요약 매체 광고비 견적 상세 카테고리 효율 키워드 소재 구매 상세 기기별 통계 아이티켓 itket 온코어 oncore',
+        login: true,
         subLabel: '사이트',
         sub: [
           ['아이티켓', '/ad-insight/itket'],
@@ -50,6 +51,7 @@ window.PORTAL_LINKS = [
       },
       {
         id: 'ga',
+        logo: 'icons/analytics.svg',
         name: '사이트 분석',
         url: '/analytics/',
         desc: '방문 · 유입 · 전환',
@@ -60,6 +62,7 @@ window.PORTAL_LINKS = [
           ['온코어', '/analytics/oncore'],
         ],
       },
+      { id: 'pagefy', logo: 'icons/pagefy.svg', name: 'Pagefy', url: '/pagefy/', desc: 'PSD → HTML 마크업 변환', tags: 'pagefy 페이지파이 PSD 상세페이지 마크업 HTML 변환 통이미지 랜딩 콘텐츠 디자인 퍼블리싱 claude 클로드 AI', login: true },
     ],
   },
   {
@@ -128,7 +131,7 @@ window.PORTAL_LINKS = [
           ['통합 관리자', 'https://accounts.godo.co.kr/login?continue=https://www.godo.co.kr/etc/login/gateway.gd?requestURL=https%3A%2F%2Fwww.godo.co.kr%2F'],
         ],
       },
-      { id: 'media', name: '광고 매체', url: 'https://ads.google.com/nav/login', desc: '구글 · 네이버 · OpenAI 광고 관리', self: false, tags: 'media 광고 매체 광고 관리자 ads manager 구글 광고 google ads 애즈 네이버 광고 naver 네이버애즈 naver ads 검색광고 searchad 파워링크 openai 오픈ai chatgpt 챗gpt 광고 캠페인 키워드', login: true,
+      { id: 'media', logo: 'icons/media.svg', name: '광고 매체', url: 'https://ads.google.com/nav/login', desc: '구글 · 네이버 · OpenAI 광고 관리', self: false, tags: 'media 광고 매체 광고 관리자 ads manager 구글 광고 google ads 애즈 네이버 광고 naver 네이버애즈 naver ads 검색광고 searchad 파워링크 openai 오픈ai chatgpt 챗gpt 광고 캠페인 키워드', login: true,
         subLabel: '광고 관리자',
         sub: [
           ['구글 광고', 'https://ads.google.com/nav/login'],
@@ -136,7 +139,6 @@ window.PORTAL_LINKS = [
           ['OpenAI 광고', 'https://ads.openai.com/auth/login'],
         ],
       },
-      { id: 'pagefy', name: 'Pagefy', url: '/pagefy/', desc: '통이미지 디자인(PSD) → HTML 마크업 변환', tags: 'pagefy 페이지파이 PSD 상세페이지 마크업 HTML 변환 통이미지 랜딩 콘텐츠 디자인 퍼블리싱 claude 클로드 AI', login: true },
     ],
   },
   {

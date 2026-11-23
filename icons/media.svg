@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <!-- 광고 매체(구글·네이버·OpenAI 광고 로그인 묶음): 한 회사 로고 대신 초록(#13803a) 둥근 네모 + 흰 확성기(lucide megaphone) -->
+  <rect width="24" height="24" rx="6" fill="#13803a"/>
+  <g transform="translate(4 4) scale(0.6667)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3 11 18-5v12L3 14v-3z"/>
+    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>
+  </g>
+</svg>
