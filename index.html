@@ -300,7 +300,7 @@
 
   <main id="groups" tabindex="-1"></main>
   <span class="sr-only" id="favlive" aria-live="polite"></span>
-  <span id="newtab" hidden>새 탭에서 열림</span><!-- 바깥 링크가 aria-describedby 로 함께 읽는 안내 -->
+  <span id="newtab" hidden>새 탭에서 열림</span><!-- 모든 카드·칩 링크가 aria-describedby 로 함께 읽는 안내 -->
   <div class="empty" id="empty" hidden>
     <h2 id="empty-title">찾는 링크가 없습니다</h2>
     <p>다른 말로 찾아보거나 검색어를 지워 전체 목록을 보세요.</p>
@@ -360,11 +360,9 @@
   };
 
   /* ── 템플릿 ───────────────────────────────── */
-  // 링크: 바깥 주소면 새 탭 + 화면 읽기 안내를 자동으로 붙인다
-  const link = (url, inner, cls = '') => {
-    const ext = isExt(url);
-    return `<a${cls ? ` class="${cls}"` : ''} href="${esc(url)}"${ext ? ' target="_blank" rel="noopener noreferrer" aria-describedby="newtab"' : ''}>${inner}</a>`;
-  };
+  // 링크: 포털 안(사내 서비스)·바깥 모두 새 탭 + 화면 읽기 안내를 자동으로 붙인다
+  const link = (url, inner, cls = '') =>
+    `<a${cls ? ` class="${cls}"` : ''} href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-describedby="newtab">${inner}</a>`;
 
   // 표시: 준비 중 · 로그인 필요
   const badge = (it, soon) =>
