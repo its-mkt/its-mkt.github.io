@@ -63,6 +63,19 @@ window.PORTAL_LINKS = [
         ],
       },
       { id: 'pagefy', logo: 'icons/pagefy.svg', name: 'Pagefy', url: '/pagefy/', desc: 'PSD → HTML 마크업 변환', tags: 'pagefy 페이지파이 PSD 상세페이지 마크업 HTML 변환 통이미지 랜딩 콘텐츠 디자인 퍼블리싱 claude 클로드 AI', login: true },
+      {
+        id: 'ui',
+        logo: 'icons/its-ui.svg',
+        name: '디자인 시스템',
+        url: '/its-ui/',
+        desc: 'its-ui · React 컴포넌트 라이브러리',
+        tags: 'its-ui itsui 디자인 시스템 design system 컴포넌트 component 라이브러리 library react 리액트 npm 버튼 카드 모달 토큰 radix 문서',
+        sub: [
+          ['시작하기', '/its-ui/#/start'],
+          ['컴포넌트', '/its-ui/#/components'],
+          ['변경 이력', '/its-ui/#/changelog'],
+        ],
+      },
     ],
   },
   {
