@@ -39,14 +39,14 @@ window.PORTAL_LINKS = [
         id: 'ads',
         logo: 'icons/ad-insight.svg',
         name: '광고 인사이트',
-        url: '/ad-insight/',
+        url: 'https://itketweb.cafe24.com/its/ad-insight/', // 2026-12-02 its.itket.com/ad-insight/ 를 닫고 cafe24(그룹웨어 로그인)로 옮김
         desc: '매체 광고비 · 견적 · 구매 통계',
         tags: 'ad-insight 광고 견적 네이버 구글 CPA 종합 요약 매체 광고비 견적 상세 카테고리 효율 키워드 소재 구매 상세 기기별 통계 아이티켓 itket 온코어 oncore',
         login: true,
         subLabel: '사이트',
         sub: [
-          ['아이티켓', '/ad-insight/itket'],
-          ['온코어', '/ad-insight/oncore'],
+          ['아이티켓', 'https://itketweb.cafe24.com/its/ad-insight/itket'],
+          ['온코어', 'https://itketweb.cafe24.com/its/ad-insight/oncore'],
         ],
       },
       {
