@@ -10,10 +10,10 @@
 - `CNAME` 파일(`its.itket.com`)은 GitHub 가 관리한다. 지우거나 고치지 않는다
 - 자체 도메인이 없는 다른 저장소의 Pages 는 자동으로 `its.itket.com/<저장소 이름>/` 에서 열린다
   - `/ad-insight/` ← its-mkt/ad-insight (vite base `/ad-insight/`)
-  - `/analytics/` ← its-mkt/analytics (해시 라우팅, base `./`)
+  - `/analytics/` ← **이 저장소의 `analytics/` 넘김 페이지** (2026-12-02 its-mkt/analytics 를 ad-insight 로 합치고 그 Pages 를 끔 → 옛 주소를 광고 인사이트 화면별 통계로 넘김. 깊은 주소는 `404.html` 이 `analytics/go.js` 를 읽어 넘긴다)
   - `/on-core-renewal/` ← its-mkt/on-core-renewal (온코어 리뉴얼 시안, 원본은 on-core.co.kr/renewal)
   - `/its-ui/` ← its-mkt/its-ui (사내 디자인 시스템 문서, 해시 라우팅, vite base `/its-ui/`)
-  - 그래서 **이 저장소에 `ad-insight/`, `analytics/`, `on-core-renewal/`, `its-ui/` 같은 폴더를 만들면 안 된다** (그 경로를 가로챈다)
+  - 그래서 **이 저장소에 `ad-insight/`, `on-core-renewal/`, `its-ui/` 같은 폴더를 만들면 안 된다** (그 경로를 가로챈다 — `analytics/` 만 위 넘김 페이지로 예외)
 - DNS: itket.com 은 NHN 네임서버, CNAME `its` → `its-mkt.github.io` (2026-11-13 등록). 고도몰 관리자에선 TXT 만 가능 → 바꿀 일이 있으면 NHN 1:1 문의 (문의 계정은 공개 저장소라 적지 않음 — 담당자에게 확인)
 
 ## 파일
