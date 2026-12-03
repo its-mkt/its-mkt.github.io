@@ -41,26 +41,12 @@ window.PORTAL_LINKS = [
         name: '광고 인사이트',
         url: 'https://itketweb.cafe24.com/its/ad-insight/', // 2026-12-02 its.itket.com/ad-insight/ 를 닫고 cafe24(그룹웨어 로그인)로 옮김
         desc: '매체 광고비 · 견적 · 구매 통계',
-        tags: 'ad-insight 광고 견적 네이버 구글 CPA 종합 요약 매체 광고비 견적 상세 카테고리 효율 키워드 소재 구매 상세 기기별 통계 아이티켓 itket 온코어 oncore',
+        tags: 'ad-insight 광고 견적 네이버 구글 CPA 종합 요약 매체 광고비 견적 상세 카테고리 효율 키워드 소재 구매 상세 기기별 통계 아이티켓 itket 온코어 oncore 사이트 분석 analytics 애널리틱스 GA4 방문 유입 전환 페이지 상품 URL 화면별 통계', // 2026-12-03 '사이트 분석' 카드를 없애고 검색어만 합침 (사이트 분석은 광고 인사이트 화면별 통계로 합쳐짐)
         login: true,
         subLabel: '사이트',
         sub: [
           ['아이티켓', 'https://itketweb.cafe24.com/its/ad-insight/itket'],
           ['온코어', 'https://itketweb.cafe24.com/its/ad-insight/oncore'],
-        ],
-      },
-      {
-        id: 'ga',
-        logo: 'icons/analytics.svg',
-        name: '사이트 분석',
-        url: 'https://itketweb.cafe24.com/its/ad-insight/itket/analytics', // 2026-12-02 광고 인사이트 '화면별 통계'로 합침 (옛 /analytics/ 는 analytics/go.js 가 넘김)
-        desc: '방문 · 유입 · 전환 (광고 인사이트 화면별 통계)',
-        tags: 'analytics 애널리틱스 GA4 방문 유입 전환 종합 요약 전환 분석 페이지 상품 URL 분석 페이지 GA4 화면별 통계 아이티켓 itket 온코어 oncore',
-        login: true,
-        subLabel: '사이트',
-        sub: [
-          ['아이티켓', 'https://itketweb.cafe24.com/its/ad-insight/itket/analytics'],
-          ['온코어', 'https://itketweb.cafe24.com/its/ad-insight/oncore/analytics'],
         ],
       },
       { id: 'pagefy', logo: 'icons/pagefy.svg', name: 'Pagefy', url: '/pagefy/', desc: 'PSD → HTML 마크업 변환', tags: 'pagefy 페이지파이 PSD 상세페이지 마크업 HTML 변환 통이미지 랜딩 콘텐츠 디자인 퍼블리싱 claude 클로드 AI', login: true },

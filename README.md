@@ -6,8 +6,7 @@ GitHub 조직 대표 Pages 사이트(`its-mkt/its-mkt.github.io`)라, 자체 도
 | 경로 | 저장소 |
 |---|---|
 | `/` | 이 저장소 (포털) |
-| `/ad-insight/` | [its-mkt/ad-insight](https://github.com/its-mkt/ad-insight) — 광고 인사이트 |
-| `/analytics/` | [its-mkt/analytics](https://github.com/its-mkt/analytics) — 사이트 분석 |
+| `/analytics/` | 이 저장소의 넘김 페이지 — 옛 사이트 분석 주소를 광고 인사이트 '화면별 통계'로 넘김 (its-mkt/analytics 는 ad-insight 로 합침) |
 | `/on-core-renewal/` | [its-mkt/on-core-renewal](https://github.com/its-mkt/on-core-renewal) — 온코어 리뉴얼 시안 |
 
 ## 링크 추가
