@@ -4,30 +4,32 @@
  *  - 간격·크기는 짝수 단위만: 2 / 4 / 8 / 12 / 16 / 20 / 24 / 28 / 32 / 40 / 48 / 64px (테두리 1px 은 헤어라인 예외)
  *  - 버튼·태그(.btn · .ibtn · .pill · .kbd · .chip 등)의 높이는 height 로 정하고 위아래 padding 은 0 — 좌우 padding 만 쓴다
  *  - 색은 아래 토큰으로만, 다크 모드는 prefers-color-scheme 으로 함께 맞춘다
+ *  - 디자인은 its-ui(사내 디자인 시스템)를 따른다 — 색은 its-ui 토큰 값, 모서리는 각지게(0), 그림자·떠오름 없는 플랫 (2026-12-01)
  */
 
 /* ── 토큰 ───────────────────────────────────── */
 :root {
   color-scheme: light dark;
 
-  /* 색 */
-  --bg: #f5f6f8; --card: #ffffff; --text: #111827; --muted: #5b6472; --faint: #8b93a1;
-  --line: #e4e7ec; --line-strong: #cfd5de; --chip: #f2f4f7;
-  --accent: #2563eb; --accent-hover: #1d4ed8; --accent-ink: #ffffff; --accent-soft: #eef3ff; --accent-tint: #e3ebff;
-  --warn: #b45309; --warn-soft: #fff7ed;
-  --tone-1: #2563eb; --tone-1-soft: #eef3ff;   /* 묶음 색 — 묶음 순서대로 1→4 반복 */
+  /* 색 — its-ui(사내 디자인 시스템, https://its.itket.com/its-ui/) 토큰 값을 따른다
+     (--bg=--its-bg · --text=--its-ink · --muted=--its-sub · --faint=--its-line3 · --line=--its-line · --line-strong=--its-line2 · --accent=--its-acc …) */
+  --bg: #f4f6f9; --card: #ffffff; --text: #1b2230; --muted: #586174; --faint: #858d9c;
+  --line: #e4e8ee; --line-strong: #cfd5de; --chip: #eef1f5;
+  --accent: #2d5fd1; --accent-hover: #2449a8; --accent-ink: #ffffff; --accent-soft: #e6edfb; --accent-tint: #d6e1f8;
+  --warn: #7a4a00; --warn-soft: #fbeccb;
+  --tone-1: #2d5fd1; --tone-1-soft: #e6edfb;   /* 묶음 색 — 묶음 순서대로 1→4 반복 (1 은 its-ui 강조색) */
   --tone-2: #0f9f6e; --tone-2-soft: #e9f8f2;
   --tone-3: #c2410c; --tone-3-soft: #fff1e8;
   --tone-4: #7c3aed; --tone-4-soft: #f3eeff;
   --star: #d97706; --star-soft: #fff8e6;       /* 즐겨찾기 ★ */
-  --shadow: 0 2px 2px rgba(16, 24, 40, .04), 0 4px 16px rgba(16, 24, 40, .06);
+  --shadow: none;                              /* its-ui 처럼 플랫 — 그림자 없음 (호버는 테두리 색으로만) */
 
   /* 간격 */
   --s-2: 2px; --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-20: 20px; --s-24: 24px;
   --s-28: 28px; --s-32: 32px; --s-40: 40px; --s-48: 48px; --s-64: 64px;
 
-  /* 모서리 */
-  --r-4: 4px; --r-8: 8px; --r-12: 12px; --r-16: 16px; --r-full: 1000px;
+  /* 모서리 — its-ui 를 따라 각진 모서리: 모두 0 (둥글게 하지 않는다. 토큰 이름은 쓰는 곳 호환을 위해 남김) */
+  --r-4: 0; --r-8: 0; --r-12: 0; --r-16: 0; --r-full: 0;
 
   /* 글자 크기 */
   --fs-2xs: 10px; --fs-xs: 12px; --fs-sm: 14px; --fs-md: 16px; --fs-lg: 18px; --fs-xl: 24px;
@@ -44,16 +46,17 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0e1014; --card: #161a21; --text: #e6e8ec; --muted: #a2a9b5; --faint: #737b88;
-    --line: #252a33; --line-strong: #353c48; --chip: #1f242d;
-    --accent: #6ea8fe; --accent-hover: #93bfff; --accent-ink: #0b1220; --accent-soft: #1a2336; --accent-tint: #1e2a42;
-    --warn: #f5a524; --warn-soft: #2a1f0d;
-    --tone-1: #6ea8fe; --tone-1-soft: #1a2336;
+    /* its-ui 다크 토큰. --accent 는 글자로도 쓰이므로 its-ui 의 글자용 강조색(--its-acctx)을 쓴다 */
+    --bg: #12151b; --card: #1b2029; --text: #eef1f6; --muted: #9aa3b2; --faint: #7c869b;
+    --line: #283040; --line-strong: #374156; --chip: #232a36;
+    --accent: #7ea1ee; --accent-hover: #a8c0f5; --accent-ink: #0b1220; --accent-soft: #1f2a44; --accent-tint: #25335a;
+    --warn: #f0c060; --warn-soft: #3a2f14;
+    --tone-1: #7ea1ee; --tone-1-soft: #1f2a44;
     --tone-2: #4ccf9f; --tone-2-soft: #13271f;
     --tone-3: #fb8a52; --tone-3-soft: #2c1a10;
     --tone-4: #b294ff; --tone-4-soft: #221b36;
     --star: #fbbf24; --star-soft: #2a2210;
-    --shadow: 0 2px 2px rgba(0, 0, 0, .3), 0 8px 16px rgba(0, 0, 0, .35);
+    --shadow: none;
   }
 }
 
