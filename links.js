@@ -143,7 +143,6 @@ window.PORTAL_LINKS = [
         sub: [
           ['이메일', 'https://stibee.com/emails'],
           ['주소록', 'https://stibee.com/lists'],
-          ['통계', 'https://stibee.com/stats'],
           ['페이지', 'https://stibee.com/page'],
         ],
       },
