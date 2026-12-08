@@ -139,6 +139,14 @@ window.PORTAL_LINKS = [
           ['OpenAI 광고', 'https://ads.openai.com/auth/login'],
         ],
       },
+      { id: 'stibee', logo: 'icons/stibee.png', name: '스티비', url: 'https://stibee.com/dashboard', desc: '이메일 뉴스레터 · 마케팅', tags: 'stibee 스티비 이메일 email 뉴스레터 newsletter 메일 발송 이메일 마케팅 구독자 주소록 캠페인 자동 이메일 통계 오픈율 클릭률 구독 폼 페이지', login: true,
+        sub: [
+          ['이메일', 'https://stibee.com/emails'],
+          ['주소록', 'https://stibee.com/lists'],
+          ['통계', 'https://stibee.com/stats'],
+          ['페이지', 'https://stibee.com/page'],
+        ],
+      },
     ],
   },
   {
