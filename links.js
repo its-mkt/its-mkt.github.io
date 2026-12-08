@@ -155,6 +155,21 @@ window.PORTAL_LINKS = [
     icon: 'draft',
     note: '작업 중인 화면',
     empty: { title: '진행 중인 시안이 없습니다', desc: '새 시안이 생기면 이곳에 바로 가기를 둡니다' },
-    items: [],
+    items: [
+      {
+        id: 'gwrwd',
+        logo: 'icons/groupware.png',
+        name: '그룹웨어 개선 시안',
+        url: '/groupware-rwd/',
+        desc: '그룹웨어 화면 클론 (더미 데이터) — 반응형·디자인 개선 작업용',
+        tags: ['그룹웨어', '반응형', 'RWD', '클론', '디자인 토큰'],
+        sub: [
+          ['메인', '/groupware-rwd/its/index.html'],
+          ['업무일지', '/groupware-rwd/its/todaywork_list.html'],
+          ['New CRM', '/groupware-rwd/its/newcrm/customer.html'],
+          ['디자인 토큰', '/groupware-rwd/design/'],
+        ],
+      },
+    ],
   },
 ];
