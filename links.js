@@ -160,9 +160,10 @@ window.PORTAL_LINKS = [
         logo: 'icons/groupware.png',
         name: '그룹웨어 개선 시안',
         url: '/groupware-rwd/',
-        desc: '그룹웨어 화면 클론 (더미 데이터) — 반응형·디자인 개선 작업용',
+        desc: '그룹웨어 반응형 개선 시안 — 클론(더미 데이터), 실제 데이터는 「새 화면 설치」로 내 브라우저에서',
         tags: ['그룹웨어', '반응형', 'RWD', '클론', '디자인 토큰'],
         sub: [
+          ['새 화면 설치 (실제 데이터)', '/groupware-rwd/userscript/'],
           ['메인', '/groupware-rwd/its/index.html'],
           ['업무일지', '/groupware-rwd/its/todaywork_list.html'],
           ['New CRM', '/groupware-rwd/its/newcrm/customer.html'],
