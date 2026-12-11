@@ -164,21 +164,6 @@ window.PORTAL_LINKS = [
         tags: ['그룹웨어', '새 디자인', '스킨', '반응형', '미리보기', 'Vercel'],
         login: true,
       },
-      {
-        id: 'gwrwd',
-        logo: 'icons/groupware.png',
-        name: '그룹웨어 개선 시안',
-        url: '/groupware-rwd/',
-        desc: '그룹웨어 반응형 개선 시안 — 클론(더미 데이터), 실제 데이터는 「새 화면 설치」로 내 브라우저에서',
-        tags: ['그룹웨어', '반응형', 'RWD', '클론', '디자인 토큰'],
-        sub: [
-          ['새 화면 설치 (실제 데이터)', '/groupware-rwd/userscript/'],
-          ['메인 (실제 데이터)', 'https://its-groupware-rwd.vercel.app/its/'], // 2026-12-09 클론 메인(/groupware-rwd/its/index.html) 대신 Vercel 중계(운영 화면 + 반응형, 보기 전용)
-          ['업무일지', '/groupware-rwd/its/todaywork_list.html'],
-          ['New CRM', '/groupware-rwd/its/newcrm/customer.html'],
-          ['디자인 토큰', '/groupware-rwd/design/'],
-        ],
-      },
     ],
   },
 ];
