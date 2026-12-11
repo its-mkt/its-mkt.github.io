@@ -159,7 +159,7 @@ window.PORTAL_LINKS = [
         id: 'gwskin',
         logo: 'icons/groupware.png',
         name: '새 그룹웨어',
-        url: 'https://groupware-rwd.vercel.app/its/index.php',
+        url: 'https://groupware-rwd.vercel.app/its/',
         desc: '실제 데이터로 보는 새 디자인',
         tags: ['그룹웨어', '새 디자인', '그룹웨어 새 디자인', '스킨', '반응형', '미리보기', 'Vercel', 'NAVER WORKS'],
         login: true,
