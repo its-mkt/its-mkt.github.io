@@ -156,6 +156,15 @@ window.PORTAL_LINKS = [
     empty: { title: '진행 중인 시안이 없습니다', desc: '새 시안이 생기면 이곳에 바로 가기를 둡니다' },
     items: [
       {
+        id: 'gwskin',
+        logo: 'icons/groupware.png',
+        name: '그룹웨어 새 디자인 미리보기',
+        url: 'https://groupware-rwd.vercel.app/its/index.php',
+        desc: '실제 그룹웨어 화면에 새 디자인(NAVER WORKS 스타일)을 얹어 보기 — 그룹웨어 계정으로 로그인, 운영 서버는 그대로',
+        tags: ['그룹웨어', '새 디자인', '스킨', '반응형', '미리보기', 'Vercel'],
+        login: true,
+      },
+      {
         id: 'gwrwd',
         logo: 'icons/groupware.png',
         name: '그룹웨어 개선 시안',
@@ -164,7 +173,7 @@ window.PORTAL_LINKS = [
         tags: ['그룹웨어', '반응형', 'RWD', '클론', '디자인 토큰'],
         sub: [
           ['새 화면 설치 (실제 데이터)', '/groupware-rwd/userscript/'],
-          ['메인', '/groupware-rwd/its/index.html'],
+          ['메인 (실제 데이터)', 'https://its-groupware-rwd.vercel.app/its/'], // 2026-12-09 클론 메인(/groupware-rwd/its/index.html) 대신 Vercel 중계(운영 화면 + 반응형, 보기 전용)
           ['업무일지', '/groupware-rwd/its/todaywork_list.html'],
           ['New CRM', '/groupware-rwd/its/newcrm/customer.html'],
           ['디자인 토큰', '/groupware-rwd/design/'],
