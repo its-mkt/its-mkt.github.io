@@ -155,6 +155,7 @@ window.PORTAL_LINKS = [
     note: '작업 중인 화면',
     empty: { title: '진행 중인 시안이 없습니다', desc: '새 시안이 생기면 이곳에 바로 가기를 둡니다' },
     items: [
+      { id: 'renewal', logo: 'logo.png', name: '아이티켓 리뉴얼', url: '/itket-renewal/', desc: '아이티켓 메인 리뉴얼 시안', tags: ['아이티켓', 'itket', '리뉴얼', '메인', '시안', '디자인', '미리보기', 'renewal'] },
       {
         id: 'gwskin',
         logo: 'icons/groupware.png',
