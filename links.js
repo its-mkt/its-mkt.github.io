@@ -63,6 +63,7 @@ window.PORTAL_LINKS = [
           ['변경 이력', '/its-ui/#/changelog'],
         ],
       },
+      { id: 'game', logo: 'icons/game.svg', name: '아이티스 랜덤 게임', url: '/game/', desc: '누가 살지, 게임이 정해 드립니다', tags: 'game 게임 랜덤 커피 내기 뽑기 대표님 면담 창고 CCTV 랜섬웨어 칩 낙하 구르마 레이스 전화 돌리기' },
     ],
   },
   {
